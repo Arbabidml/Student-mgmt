@@ -1,0 +1,13 @@
+import frappe
+from frappe.model.document import Document
+
+class Enrollment(Document):
+    def before_save(self):
+        course_doc = frappe.get_doc("Course", self.course)
+        available = int(course_doc.seats)
+        if available <= 0:
+            frappe.throw(
+                f"Cannot enroll in {course_doc.course_name}. Available Seats: {available}"
+            )
+        course_doc.seats = available - 1
+        course_doc.save()
