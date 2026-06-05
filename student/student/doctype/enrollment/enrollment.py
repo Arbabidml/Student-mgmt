@@ -11,3 +11,13 @@ class Enrollment(Document):
             )
         course_doc.seats = available - 1
         course_doc.save()
+
+    def after_insert(self):
+        frappe.get_doc({
+            "doctype": "ToDo",
+            "description": f"Student: {self.participant}\nCourse Fee: {self.course_fee}",
+            "reference_type": "Enrollment",
+            "reference_name": self.name,
+            "status": "Open"
+        }).insert(ignore_permissions=True)
+        frappe.db.commit()

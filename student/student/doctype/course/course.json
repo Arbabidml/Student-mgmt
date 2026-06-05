@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "field:course_name",
  "creation": "2026-06-04 18:17:08.549488",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -15,7 +16,8 @@
   {
    "fieldname": "course_name",
    "fieldtype": "Data",
-   "label": "Course Name"
+   "label": "Course Name",
+   "unique": 1
   },
   {
    "fieldname": "duration",
@@ -41,10 +43,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-04 18:18:51.580102",
+ "modified": "2026-06-05 14:54:46.143562",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Course",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

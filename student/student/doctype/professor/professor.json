@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "field:professor_name",
  "creation": "2026-06-04 18:19:05.966540",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -13,7 +14,8 @@
   {
    "fieldname": "professor_name",
    "fieldtype": "Data",
-   "label": "Professor Name"
+   "label": "Professor Name",
+   "unique": 1
   },
   {
    "fieldname": "email",
@@ -29,10 +31,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-04 18:20:07.867484",
+ "modified": "2026-06-05 14:55:11.671854",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Professor",
+ "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [
   {

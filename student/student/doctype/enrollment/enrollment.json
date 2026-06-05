@@ -18,9 +18,9 @@
  "fields": [
   {
    "fieldname": "participant_type",
-   "fieldtype": "Link",
+   "fieldtype": "Select",
    "label": "Participant Type",
-   "options": "DocType"
+   "options": "Student\nProfessor"
   },
   {
    "fieldname": "participant",
@@ -40,9 +40,11 @@
    "label": "Enrollment ID"
   },
   {
+   "default": "2000",
    "fieldname": "registration_fee",
    "fieldtype": "Currency",
-   "label": "Registration Fee"
+   "label": "Registration Fee",
+   "read_only": 1
   },
   {
    "fieldname": "course_fee",
@@ -67,8 +69,13 @@
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2026-06-04 18:24:56.993334",
+ "links": [
+  {
+   "link_doctype": "ToDo",
+   "link_fieldname": "reference_name"
+  }
+ ],
+ "modified": "2026-06-05 15:00:29.682634",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Enrollment",
