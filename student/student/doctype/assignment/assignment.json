@@ -8,7 +8,10 @@
   "student",
   "course",
   "semester",
-  "assignment_details"
+  "assignment_details",
+  "professor",
+  "marks",
+  "amended_from"
  ],
  "fields": [
   {
@@ -32,12 +35,38 @@
    "fieldname": "assignment_details",
    "fieldtype": "Text",
    "label": "Assignment Details"
+  },
+  {
+   "fieldname": "professor",
+   "fieldtype": "Link",
+   "label": "Professor",
+   "options": "Professor"
+  },
+  {
+   "fieldname": "marks",
+   "fieldtype": "Int",
+   "label": "Marks"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Assignment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2026-06-05 12:44:32.743097",
+ "links": [
+  {
+   "link_doctype": "ToDo",
+   "link_fieldname": "reference_name"
+  }
+ ],
+ "modified": "2026-06-08 18:25:21.934775",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Assignment",

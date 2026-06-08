@@ -1,4 +1,18 @@
 frappe.ui.form.on("Assignment", {
+    setup(frm){
+        frm.make_methods={
+            "ToDo":()=>{
+                frappe.model.open_mapped_doc({
+                    method: "student.student.doctype.assignment.assignment.make_todo",
+            
+                    args:{
+                        referenceType:"Assignment",
+                        source_name:frm.doc.name
+                    }
+                })
+            }
+        }
+    },
     course(frm) {
         console.log("Selected course:", frm.doc.course);
         apply_student_filter(frm);

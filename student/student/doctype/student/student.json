@@ -1,26 +1,21 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "field:first_name",
+ "autoname": "field:student_name",
  "creation": "2026-06-04 18:14:13.683499",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "first_name",
+  "student_name",
   "last_name",
   "email",
   "dob",
-  "phone"
+  "phone",
+  "status",
+  "attendencce_count",
+  "grade"
  ],
  "fields": [
-  {
-   "fieldname": "first_name",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "First Name",
-   "reqd": 1,
-   "unique": 1
-  },
   {
    "fieldname": "last_name",
    "fieldtype": "Data",
@@ -40,12 +35,37 @@
    "fieldname": "phone",
    "fieldtype": "Phone",
    "label": "Phone"
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nInactive"
+  },
+  {
+   "fieldname": "attendencce_count",
+   "fieldtype": "Int",
+   "label": "Attendence Count"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Select",
+   "label": "Grade",
+   "options": "A\nB\nC\nD"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-05 14:54:14.247159",
+ "modified": "2026-06-08 14:57:39.522466",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Student",

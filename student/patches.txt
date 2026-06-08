@@ -4,3 +4,7 @@
 
 [post_model_sync]
 # Patches added in this section will be executed after doctypes are migrated
+student.patches.08-06-2026_change_course_name
+student.patches.08-06-2026_rename_field_name
+student.patches.08-06-2026_insert_5_new_records #2
+student.patches.08-06-2026_update_student_status #3
