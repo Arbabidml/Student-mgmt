@@ -1,0 +1,54 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"tBamyvk3K6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Student Management Dashboard</span>\",\"col\":12}},{\"id\":\"FAWNZMk_A9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Students\",\"col\":3}},{\"id\":\"qBIYivxnDh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Enrollment\",\"col\":3}},{\"id\":\"HPff6eO_3X\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Course\",\"col\":3}}]",
+ "creation": "2026-06-09 12:57:11.096408",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "color-rank",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Student Management Dashboard",
+ "links": [],
+ "modified": "2026-06-09 13:06:18.516984",
+ "modified_by": "Administrator",
+ "module": "Student",
+ "name": "Student Management Dashboard",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Cyan",
+   "doc_view": "New",
+   "label": "Students",
+   "link_to": "Student",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "New",
+   "label": "Enrollment",
+   "link_to": "Enrollment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "New",
+   "label": "Course",
+   "link_to": "Course",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Student Management Dashboard"
+}
