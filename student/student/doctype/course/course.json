@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "autoname": "field:course_name",
  "creation": "2026-06-04 18:17:08.549488",
@@ -43,7 +44,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-09 12:50:58.478794",
+ "modified": "2026-06-10 17:36:52.602123",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Course",
@@ -73,6 +74,15 @@
    "role": "CourseManager",
    "share": 1,
    "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Student",
+   "share": 1
   }
  ],
  "row_format": "Dynamic",

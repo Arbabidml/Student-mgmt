@@ -13,7 +13,8 @@
   "course_fee",
   "total_fee",
   "semester",
-  "course_credit"
+  "course_credit",
+  "amended_from"
  ],
  "fields": [
   {
@@ -65,17 +66,28 @@
    "fieldname": "course_credit",
    "fieldtype": "Int",
    "label": "Course Credit"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Enrollment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
+ "is_submittable": 1,
  "links": [
   {
    "link_doctype": "ToDo",
    "link_fieldname": "reference_name"
   }
  ],
- "modified": "2026-06-09 12:51:18.102290",
+ "modified": "2026-06-10 10:32:42.909505",
  "modified_by": "Administrator",
  "module": "Student",
  "name": "Enrollment",

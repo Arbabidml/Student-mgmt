@@ -253,3 +253,10 @@ scheduler_events = {
         "student.tasks.update_grade_from_assignment"
     ]
 }
+override_doctype_class = {
+    "ToDo": "student.overrides.todo.CustomToDo"
+}
+
+doctype_js = {
+    "ToDo": "public/js/todo.js"
+}

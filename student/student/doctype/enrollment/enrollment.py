@@ -11,6 +11,12 @@ class Enrollment(Document):
             )
         course_doc.seats = available - 1
         course_doc.save()
+    def on_submit(self):
+        course = frappe.get_doc("Course", self.course)
+        if course.seats <= 0:
+            frappe.throw("No seats available for this course")
+        course.seats -= 1
+        course.save(ignore_permissions=True)
 
     def after_insert(self):
         frappe.get_doc({
